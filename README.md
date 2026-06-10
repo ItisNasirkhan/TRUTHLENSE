@@ -5,7 +5,7 @@ A privacy-first fake review detection system that runs entirely within the user'
 
 ## 🌐 Live Demo
 
-🔗 **Vercel Deployment:** [Add Your Vercel URL Here]
+🔗 **Vercel Deployment:** [https://truthlense-lac.vercel.app/]
 
 ---
 
@@ -172,9 +172,9 @@ The application is also deployed on **Vercel**, allowing anyone to use it direct
 
 ### Live Demo
 
-```text
-https://your-project-name.vercel.app
-```
+
+https://your-project-name.vercel.app](https://truthlense-lac.vercel.app/
+
 
 Replace the above link with your actual Vercel deployment URL.
 
@@ -225,9 +225,9 @@ Topics covered include:
 Bachelor of Science in Computer Science  
 SZABIST Karachi  
 
-- GitHub: https://github.com/yourusername
+- GitHub: https://github.com/Itisnasirkhan
 - LinkedIn: https://linkedin.com/in/yourprofile
-- Email: your-email@example.com
+- Email: nk.102030g@gmail.com
 
 ---
 
